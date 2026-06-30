@@ -37616,73 +37616,54 @@ class rM {
 const oM = [
     {
       id: 0,
-      name: "the iqic",
-      description: "Delivered a professional freelance project for a quality inspection company, creating a comprehensive business website",
+      name: "Tickk — Marketplace App",
+      description: "Led a 3-member team to build a buyer-seller marketplace app. Devised a bidding algorithm handling 100+ monthly interactions with real-time state management. Firebase push notifications achieved 85% opt-in rate, boosting retention by 30%.",
       image: "images/projects/theiqic.jpeg",
-      tags: ["javascript", "html", "css", "freelance"],
-      liveview: "https://theiqic.com/",
-      // github: "https://github.com/satvik9373/coffee-website-.git",
-      alt: "Coffee Shop Website",
+      tags: ["flutter", "nodejs", "firebase", "realtime"],
+      liveview: "https://play.google.com/store/apps/details?id=in.tickk",
+      alt: "Tickk Marketplace App",
     },
     {
       id: 1,
-      name: "venchers campaign",
-      description: "a block-based photo sharing system inspired by the historic Million Dollar Homepage concept",
+      name: "Estetica Vendor App",
+      description: "Architected and scaled the Estetica Vendor App for beauty and wellness professionals. Engineered real-time notifications and alarm systems across iOS and Android, resulting in a 25% increase in user engagement.",
       image: "images/projects/krushigram.png",
-      tags: ["react", "express", "multer", "googleAuth","Cloudinery"],
-      liveview: "https://venchers-campaign.vercel.app/",
-      alt: "venchers campaign",
+      tags: ["flutter", "nodejs", "realtime"],
+      alt: "Estetica Vendor App",
     },
     {
       id: 2,
-      name: "vapor ui",
-      description: "UI component library featuring 20+ reusable components, text animations, background animations, loading page elements, and interactive UI element ",
+      name: "Computer Automation",
+      description: "Accessibility desktop app enabling complete device control for physically disabled users via computer vision. Achieved 97.8% accuracy in gesture recognition and 99.2% blink detection precision for seamless click interactions.",
       image: "images/projects/vaporui.jpeg",
-      tags: ["javascript", "react", "ui","framer"],
-      liveview: "https://vapor-ui.vercel.app/",
-      // github: "https://github.com/satvik9373/yoga-class.git",
-      alt: "Fitness Institute",
+      tags: ["python", "computervision"],
+      alt: "Computer Automation Accessibility App",
     },
     {
       id: 3,
-      name: "Quick Labs",
-      description: "Quick labs is an LMS developed for teaching assistants at my university to provide lab solutions, manage materials, and support students.",
+      name: "Healthcare Platform",
+      description: "Implemented scalable Flutter frontend for a healthcare platform, integrating Google Maps API for real-time doctor location tracking (reduced uncertainty by 85%) and Razorpay payments with 99.8% transaction success rate.",
       image: "images/projects/studybuddy.jpeg",
-      tags: ["javascript", "react", "mongodb", ""],
-      liveview: "http://quicklabs.fun/",
-      // github: "https://github.com/satvik9373/Think-Beyond-Marketing",
-      alt: "Digital Marketing Agency",
+      tags: ["flutter", "firebase", "maps"],
+      alt: "Healthcare Platform App",
     },
     {
       id: 4,
-      name: "Open Talk",
-      description: "Open Talk is a platform where people can share their achievements and hacks, allowing others to like or dislike them without needing an account.",
+      name: "Hyperlocal E-Commerce",
+      description: "End-to-end development of a hyperlocal e-commerce application. Engineered Node.js backend services reducing API response times by 65%, with an advanced filtering system processing 10+ parameters in sub-second performance.",
       image: "images/projects/opentalk.jpeg",
-      tags: ["react", "mongodb", "express"],
-      liveview: "https://opentalk1.netlify.app/",
-      // github: "https://github.com/satvik9373/lms-websitee",
-      alt: "Affiliate Marketing and earning Website",
+      tags: ["flutter", "nodejs"],
+      alt: "Hyperlocal E-Commerce App",
     },
   ],
   aM = {
-    html: '<div class="work-item-tag" style="background: white; border: 1px solid #7C8594; color: #7C8594">HTML</div>',
-    css: '<div class="work-item-tag" style="background: white; border: 1px solid #7C8594; color: #7C8594">CSS</div>',
-    javascript:
-      '<div class="work-item-tag" style="background: #FFB800;">JavaScript</div>',
-    react:
-      '<div class="work-item-tag" style="background: #21BAEB;">React js</div>',
-    mongodb:'<div class="work-item-tag" style="background: #4fe461;">MongoDB</div>',
-    googleAuth:'<div class="work-item-tag" style="background: #4fe461;">Google Auth</div>',
-    express:
-      '<div class="work-item-tag" style="background: #333;">Express</div>',
-    multer:
-      '<div class="work-item-tag" style="background:rgb(187, 93, 93);">Multer</div>',
-      Cloudinery: '<div class="work-item-tag" style="background:rgb(73, 143, 248);">Cloudinery</div>',
-      freelance: '<div class="work-item-tag" style="background:rgb(73, 143, 248);">Freelancs</div>',
-    ui: '<div class="work-item-tag" style="background: #CA49F8;">UI Design</div>',
-    tailwind: '<div class="work-item-tag" style="background:rgb(234, 248, 73);">Tailwind</div>',
-    game: '<div class="work-item-tag" style="background: #e86ef0;">Game</div>',
-    framer: '<div class="work-item-tag" style="background: #e86ef0;">Framer</div>',
+    flutter: '<div class="work-item-tag" style="background: #54C5F8; color: white;">Flutter</div>',
+    nodejs: '<div class="work-item-tag" style="background: #68A063; color: white;">Node.js</div>',
+    firebase: '<div class="work-item-tag" style="background: #FFA611; color: white;">Firebase</div>',
+    realtime: '<div class="work-item-tag" style="background: #FF923E; color: white;">Real-time</div>',
+    python: '<div class="work-item-tag" style="background: #3572A5; color: white;">Python</div>',
+    computervision: '<div class="work-item-tag" style="background: #A259FF; color: white;">Computer Vision</div>',
+    maps: '<div class="work-item-tag" style="background: #34A853; color: white;">Google Maps</div>',
   };
 class lM {
   constructor() {
@@ -37871,24 +37852,28 @@ class lM {
 }
 const cM = [
   {
-    name: "web development",
+    name: "Flutter & Dart",
+    width: "95%",
+  },
+  {
+    name: "Node.js & REST APIs",
+    width: "88%",
+  },
+  {
+    name: "Firebase & Databases",
     width: "90%",
   },
   {
-    name: "app devlopment",
-    width: "55%",
+    name: "Real-time Systems",
+    width: "85%",
   },
   {
-    name: "graphic design",
-    width: "90%",
+    name: "Scalable Architecture",
+    width: "87%",
   },
   {
-    name: "frontend",
+    name: "Python",
     width: "80%",
-  },
-  {
-    name: "backend",
-    width: "75%",
   },
 ];
 class hM {
@@ -39201,10 +39186,6 @@ class yM {
         container: document.getElementById("contact-name-input"),
       },
       {
-        input: document.getElementById("contact-email-input-field"),
-        container: document.getElementById("contact-email-input"),
-      },
-      {
         input: document.getElementById("contact-message-input-field"),
         container: document.getElementById("contact-message-input"),
       },
@@ -39267,32 +39248,18 @@ class yM {
   }
   checkNameInput() {
     const e = this.fields[0];
-    e.input.value.length >= 4 ? this.checkEmailInput() : this.showError(e);
-  }
-  checkEmailInput() {
-    const e = this.fields[1];
-    /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(e.input.value)
-      ? this.checkMessageInput()
-      : this.showError(e);
+    e.input.value.length >= 4 ? this.checkMessageInput() : this.showError(e);
   }
   checkMessageInput() {
-    const e = this.fields[2];
+    const e = this.fields[1];
     e.input.value.length >= 10 ? this.sendMail() : this.showError(e);
   }
-  async sendMail() {
-    this.showContainer("loading");
-    const e = await fetch("/api/contact", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        name: this.fields[0].input.value,
-        email: this.fields[1].input.value,
-        message: this.fields[2].input.value,
-      }),
-    });
-    this.showResult(e);
+  sendMail() {
+    const name = this.fields[0].input.value;
+    const message = this.fields[1].input.value;
+    const text = encodeURIComponent("Hi Saroj,\n\nName: " + name + "\n\nMessage: " + message);
+    window.open("https://wa.me/916280644889?text=" + text, "_blank");
+    this.showResult({ status: 200 });
   }
   hideAllContainers() {
     this.domElements.formContainer.classList.add("hide"),
